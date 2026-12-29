@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>almazi4ik's games</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      color: #222222;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .site-title {
+      text-align: center;
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 24px;
+      padding: 16px;
+      background-color: #ffffff;
+      border: 2px solid #888888;
+    }
+
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .game-box {
+      position: relative;
+      background-color: #ffffff;
+      border: 2px solid #888888;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .game-label {
+      position: absolute;
+      bottom: 8px;
+      left: 0;
+      width: 100%;
+      color: #222222;
+      text-align: center;
+      font-size: 16px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .game-box:hover .game-label,
+    .game-box:active .game-label {
+      opacity: 1;
+    }
+
+    @media (max-width: 900px) {
+      .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .games-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="site-title">almazi4ik's games</h1>
+
+    <div class="games-grid">
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+      <div class="game-box"><span class="game-label">??? ??? ??? ???</span></div>
+    </div>
+  </div>
+
+</body>
+</html>
